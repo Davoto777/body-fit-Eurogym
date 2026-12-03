@@ -1,130 +1,3 @@
-<<<<<<< HEAD
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Body-Fit Eurogym · Gimnasio en Avilés</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<header>
-  <div class="wrap">
-    <a class="logo" href="#inicio">Body-Fit<b>Eurogym</b></a>
-    <nav aria-label="Principal">
-      <a href="#sala">La sala</a>
-      <a href="#actividades">Actividades</a>
-      <a href="#horarios">Horarios</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </div>
-</header>
-
-<main id="inicio">
-  <div class="hero">
-    <div class="txt">
-      <h1>Entrena<br>en Avilés</h1>
-      <p>Sala de musculación, clases dirigidas y entrenadores que te conocen por tu nombre.</p>
-      <div class="btns">
-        <a class="btn p" href="#contacto">Pide tu día de prueba</a>
-        <a class="btn" href="#horarios">Ver horarios</a>
-      </div>
-    </div>
-    <div class="foto" data-foto="portada"><span>Foto de portada</span></div>
-  </div>
-
-  <div class="band">
-    <div class="wrap">
-      <span>Musculación</span>
-      <span>Cardio</span>
-      <span>Clases dirigidas</span>
-      <span>Entrenamiento personal</span>
-    </div>
-  </div>
-
-  <section id="sala">
-    <div class="wrap">
-      <h2>La sala</h2>
-      <div class="mosaico">
-        <div class="foto m1" data-foto="sala-1"><span>Sala principal</span></div>
-        <div class="foto m2" data-foto="sala-2"><span>Peso libre</span></div>
-        <div class="foto m3" data-foto="sala-3"><span>Cardio</span></div>
-        <div class="foto m4" data-foto="sala-4"><span>Zona de clases</span></div>
-        <div class="foto m5" data-foto="sala-5"><span>Máquinas</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="actividades" class="alt">
-    <div class="wrap">
-      <h2>Actividades</h2>
-      <div class="acts">
-        <div class="act">
-          <h3>Musculación</h3>
-          <p>Máquinas guiadas y zona de peso libre, con monitor en sala para resolver dudas.</p>
-          <small>Sala libre</small>
-        </div>
-        <div class="act">
-          <h3>Clases dirigidas</h3>
-          <p>Añade aquí tus clases: spinning, body pump, pilates, zumba, funcional…</p>
-          <small>Con horario</small>
-        </div>
-        <div class="act">
-          <h3>Entrenamiento personal</h3>
-          <p>Plan a tu medida con un entrenador, por objetivo y nivel.</p>
-          <small>Con cita previa</small>
-        </div>
-        <div class="act">
-          <h3>Cardio</h3>
-          <p>Cintas, bicis y elípticas para calentar o para una sesión completa.</p>
-          <small>Sala libre</small>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="horarios">
-    <div class="wrap dos">
-      <div>
-        <h2>Horarios</h2>
-        <table>
-          <tr><td>Lunes a viernes</td><td>08:00 – 22:00</td></tr>
-          <tr><td>Sábados</td><td>9:00 – 14:00</td></tr>
-          <tr><td>Domingos y festivos</td><td>CERRADOS</td></tr>
-        </table>
-      </div>
-      <div class="foto foto-equipo" data-foto="horarios"><span>Foto del equipo</span></div>
-    </div>
-  </section>
-
-  <section id="contacto" class="alt">
-    <div class="wrap dos">
-      <div>
-        <h2>Ven a vernos</h2>
-        <dl class="dato"><dt>Dirección</dt><dd>Calle de José Manuel Pedregal 16, 33401, Avilés</dd></dl>
-        <dl class="dato"><dt>Teléfono</dt><dd>613 18 34 64</dd></dl>
-        <dl class="dato"><dt>Email</dt><dd>eurogymbodyfit@gmail.com</dd></dl>
-        <a class="btn p" href="#contacto">Reserva tu día de prueba</a>
-      </div>
-      <div class="foto mapa" data-foto="entrada"><span>Foto de la entrada</span></div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Body-Fit Eurogym · Avilés, Asturias</span>
-    <span>Aviso legal y privacidad</span>
-  </div>
-</footer>
-
-</body>
-</html>
-=======
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -141,14 +14,25 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#inicio">Body-Fit<b>Eurogym</b></a>
-    <nav aria-label="Principal">
+    <a class="logo" href="#inicio" aria-label="Body-Fit Eurogym - Ir al inicio">
+      <img src="img/logo.png" alt="Logo Body-Fit Eurogym">
+    </a>
+    <nav id="nav-principal" aria-label="Principal">
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="#horarios">Horarios</a>
       <a href="#sala">La sala</a>
       <a href="#actividades">Actividades</a>
-      <a href="#horarios">Horarios</a>
+      <a href="#clases">Clases</a>
       <a href="#contacto">Contacto</a>
     </nav>
-    <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">◐</button>
+    <div class="header-acciones">
+      <button id="theme-toggle" class="theme-btn" type="button" aria-label="Cambiar tema claro u oscuro" title="Cambiar tema">◐</button>
+      <button id="menu-toggle" class="menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-principal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </div>
 </header>
 
@@ -161,7 +45,7 @@
       <h1>Entrena<br>en Avilés</h1>
       <p>Sala de musculación, clases dirigidas y entrenadores que te conocen por tu nombre.</p>
       <div class="btns">
-        <a class="btn p" href="https://wa.me/34613183464?text=Hola%20Body-Fit%20Eurogym,%20me%20gustar%C3%ADa%20pedir%20mi%20d%C3%ADa%20de%20prueba" target="_blank" rel="noopener">Pide tu día de prueba</a>
+        <a class="btn p" href="https://www.facebook.com/profile.php?id=100044012871485&sk=photos" target="_blank" rel="noopener">Quiénes somos</a>
         <a class="btn btn-light" href="#horarios">Ver horarios</a>
       </div>
     </div>
@@ -176,79 +60,125 @@
     </div>
   </div>
 
-  <section id="sala">
+  <!-- SECCIÓN QUIÉNES SOMOS -->
+  <section id="quienes-somos" class="alt">
+    <div class="wrap dos">
+      <div class="reveal">
+        <span class="eyebrow">NUESTRA FILOSOFÍA</span>
+        <h2 style="margin-top: 14px;">Quiénes somos</h2>
+        <p class="texto-bloque">Somos un <strong>gimnasio de barrio en Avilés</strong> de los de toda la vida: cercano, sin masificaciones y con un ambiente sano donde todo el mundo se siente bienvenido desde el primer día, tanto si empiezas de cero como si llevas años entrenando.</p>
+        <p class="texto-bloque">Aquí no eres un número más. Nuestros <strong>monitores están siempre pendientes de ti</strong> en la sala para corregir tu técnica, resolver dudas y ayudarte a progresar con seguridad.</p>
+      </div>
+
+      <div class="valores-grid reveal">
+        <div class="valor-card">
+          <h3>Gimnasio de barrio</h3>
+          <p>Trato familiar, cercano y sin postureos, en pleno centro de Avilés.</p>
+        </div>
+        <div class="valor-card">
+          <h3>Muy buen ambiente</h3>
+          <p>Compañerismo real entre socios para entrenar a gusto cada día.</p>
+        </div>
+        <div class="valor-card">
+          <h3>Monitores pendientes</h3>
+          <p>Atención continua en sala para guiarte con tus ejercicios y rutinas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN HORARIOS (DEBAJO DE QUIÉNES SOMOS Y CENTRADO) -->
+  <section id="horarios">
+    <div class="wrap horarios-centrados">
+      <div class="horarios-caja reveal">
+        <h2>Horarios</h2>
+        <table>
+          <tr><td>Lunes a viernes</td><td>08:00 – 22:00</td></tr>
+          <tr><td>Sábados</td><td>09:00 – 14:00</td></tr>
+          <tr><td>Domingos y festivos</td><td>CERRADOS</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN LA SALA -->
+  <section id="sala" class="alt">
     <div class="wrap">
       <div class="section-head">
         <h2>La sala</h2>
-        <div class="filtros" role="tablist" aria-label="Filtrar fotos de la sala">
-          <button class="filtro active" data-filter="all" type="button">Vista general</button>
-          <button class="filtro" data-filter="musculacion" type="button">Musculación y peso libre</button>
-          <button class="filtro" data-filter="cardio" type="button">Cardio y funcional</button>
-        </div>
       </div>
 
-      <!-- MOSAICO PRINCIPAL (fotos seleccionadas sin duplicados) -->
+      <!-- Mosaico principal -->
       <div class="mosaico" id="galeria-mosaico">
-        <figure class="foto m1 reveal" data-cat="musculacion" data-caption="Sala principal de musculación">
-          <img src="generalAbajo2.jpeg" alt="Vista general de la sala de musculación de Body-Fit Eurogym" loading="eager">
-          <figcaption>Sala principal</figcaption>
+        <figure class="foto m1 reveal" data-cat="musculacion" data-caption="Vista general de la sala de musculación">
+          <img src="img/generalAbajo2.jpg" alt="Vista general de la sala de musculación de Body-Fit Eurogym" loading="eager">
+          <figcaption>Vista general</figcaption>
         </figure>
 
-        <figure class="foto m2 reveal" data-cat="musculacion" data-caption="Zona de mancuernas y bancos">
-          <img src="mancuernasBancos.jpeg" alt="Zona de mancuernas y bancos de entrenamiento" loading="lazy">
-          <figcaption>Peso libre y mancuernas</figcaption>
+        <figure class="foto m2 reveal" data-cat="musculacion" data-caption="Musculación y peso libre">
+          <img src="img/mancuernasBancos.jpeg" alt="Zona de mancuernas y bancos de entrenamiento" loading="lazy">
+          <figcaption>Musculación y peso libre</figcaption>
         </figure>
 
-        <figure class="foto m3 reveal" data-cat="cardio" data-caption="Zona de cardio y cintas">
-          <img src="fotoEntradaCintas.jpeg" alt="Pasillo y zona de cintas de correr" loading="lazy">
-          <figcaption>Cardio</figcaption>
+        <figure class="foto m3 reveal" data-cat="cardio" data-caption="Cardio y funcional">
+          <img src="img/fotoEntradaCintas.jpeg" alt="Pasillo y zona de cintas de correr" loading="lazy">
+          <figcaption>Cardio y funcional</figcaption>
         </figure>
 
         <figure class="foto m4 reveal" data-cat="cardio" data-caption="Sala de clases dirigidas">
-          <img src="sala1Lado.jpeg" alt="Sala diáfana para clases dirigidas y estiramientos" loading="lazy">
+          <img src="img/sala1Lado.jpeg" alt="Sala diáfana para clases dirigidas y estiramientos" loading="lazy">
           <figcaption>Zona de clases</figcaption>
         </figure>
 
         <figure class="foto m5 reveal" data-cat="musculacion" data-caption="Máquinas guiadas y poleas">
-          <img src="maquinas.jpeg" alt="Máquinas de musculación guiadas" loading="lazy">
+          <img src="img/maquinas.jpg" alt="Máquinas de musculación guiadas" loading="lazy">
           <figcaption>Máquinas</figcaption>
         </figure>
       </div>
 
-      <!-- GALERÍA EXTRA DESPLEGABLE CON EL RESTO DE TU EQUIPAMIENTO -->
+      <!-- Galería adicional con el resto de zonas y equipamiento -->
       <details class="mas-fotos">
-        <summary class="btn">Ver más equipamiento y zonas del gimnasio (+6 fotos)</summary>
+        <summary class="btn">Ver más zonas y equipamiento (+8 fotos)</summary>
         <div class="grid-extra">
           <figure class="foto" data-cat="musculacion" data-caption="Zona de press y multipower">
-            <img src="press.jpeg" alt="Multipower y bancos de press" loading="lazy">
+            <img src="img/press.jpeg" alt="Multipower y bancos de press" loading="lazy">
             <figcaption>Press y multipower</figcaption>
           </figure>
           <figure class="foto" data-cat="musculacion" data-caption="Cruce de poleas y pecho">
-            <img src="pechoAperturas.jpeg" alt="Máquina de aperturas y poleas" loading="lazy">
+            <img src="img/pechoAperturas.jpeg" alt="Máquina de aperturas y poleas" loading="lazy">
             <figcaption>Poleas y pecho</figcaption>
           </figure>
-          <figure class="foto" data-cat="cardio" data-caption="Zona superior de pierna y cardio">
-            <img src="arribaPierna.jpeg" alt="Bicicletas estáticas y zona de pierna" loading="lazy">
-            <figcaption>Zona superior · Pierna y bici</figcaption>
+          <figure class="foto" data-cat="cardio" data-caption="Planta superior · Zona de pierna y bici">
+            <img src="img/arribaPierna.jpg" alt="Bicicletas estáticas y zona de pierna en planta superior" loading="lazy">
+            <figcaption>Planta superior · Pierna y bici</figcaption>
+          </figure>
+          <figure class="foto" data-cat="cardio" data-caption="Planta superior · Zona de abdominales y core">
+            <img src="img/arribaAbs.jpeg" alt="Zona de abdominales y trabajo de core en planta superior" loading="lazy">
+            <figcaption>Planta superior · Abdominales</figcaption>
           </figure>
           <figure class="foto" data-cat="cardio" data-caption="Material funcional, saco y kettlebells">
-            <img src="cosasSala.jpeg" alt="Saco de boxeo, kettlebells y material funcional" loading="lazy">
+            <img src="img/cosasSala.jpeg" alt="Saco de boxeo, kettlebells y material funcional" loading="lazy">
             <figcaption>Material funcional</figcaption>
           </figure>
           <figure class="foto" data-cat="musculacion" data-caption="Agarres y accesorios de polea">
-            <img src="agarres.jpeg" alt="Panel organizado de agarres para poleas" loading="lazy">
+            <img src="img/agarres.jpeg" alt="Panel organizado de agarres para poleas" loading="lazy">
             <figcaption>Agarres y accesorios</figcaption>
           </figure>
           <figure class="foto" data-cat="musculacion" data-caption="Discos olímpicos y carga">
-            <img src="discos.jpeg" alt="Soporte con discos de peso" loading="lazy">
+            <img src="img/discos.jpg" alt="Soporte con discos de peso" loading="lazy">
             <figcaption>Discos y carga</figcaption>
+          </figure>
+          <figure class="foto" data-cat="all" data-caption="Acceso y recepción interior">
+            <img src="img/fotoEntrada2V.jpeg" alt="Pasillo de entrada y recepción de Body-Fit Eurogym" loading="lazy">
+            <figcaption>Recepción y pasillo</figcaption>
           </figure>
         </div>
       </details>
     </div>
   </section>
 
-  <section id="actividades" class="alt">
+  <!-- SECCIÓN ACTIVIDADES -->
+  <section id="actividades">
     <div class="wrap">
       <h2>Actividades</h2>
       <div class="acts">
@@ -259,7 +189,7 @@
         </div>
         <div class="act reveal">
           <h3>Clases dirigidas</h3>
-          <p>Sesiones dinámicas en grupo en nuestra sala dedicada: funcional, tonificación, core, movilidad y más.</p>
+          <p>Sesiones dinámicas en grupo en nuestra sala dedicada: funcional, tonificación, core, movilidad, kickboxing y más.</p>
           <small>Con horario</small>
         </div>
         <div class="act reveal">
@@ -276,24 +206,32 @@
     </div>
   </section>
 
-  <section id="horarios">
+  <!-- SECCIÓN CLASES DIRIGIDAS Y HORARIO DE CLASES -->
+  <section id="clases" class="alt">
     <div class="wrap dos">
       <div class="reveal">
-        <h2>Horarios</h2>
-        <table>
-          <tr><td>Lunes a viernes</td><td>08:00 – 22:00</td></tr>
-          <tr><td>Sábados</td><td>09:00 – 14:00</td></tr>
-          <tr><td>Domingos y festivos</td><td>CERRADOS</td></tr>
-        </table>
+        <span class="eyebrow">ACTIVIDADES EN GRUPO</span>
+        <h2 style="margin-top: 14px;">Clases dirigidas</h2>
+        <p class="texto-bloque">En nuestra sala de actividades organizamos sesiones variadas durante la semana para que entrenes en grupo, te motives y trabajes fuerza, resistencia y agilidad a cualquier nivel.</p>
+        <div class="destacado-kick">
+          <h3>Kickboxing · 2 días de prueba gratis</h3>
+          <p>¿Te apetece probar kickboxing? Ven a entrenar con nosotros y disfruta de <strong>2 días de prueba totalmente gratis</strong> para conocer la dinámica de la clase, el grupo y al entrenador antes de decidirte.</p>
+          <a class="btn p" href="https://www.facebook.com/profile.php?id=100044012871485&sk=photos" target="_blank" rel="noopener">Reservar prueba de Kickboxing</a>
+        </div>
       </div>
-      <figure class="foto foto-equipo reveal" data-caption="Acceso a las plantas del gimnasio">
-        <img src="escaleras.jpeg" alt="Interior y acceso entre plantas de Body-Fit Eurogym" loading="lazy">
-        <figcaption>Instalaciones en dos plantas</figcaption>
-      </figure>
+
+      <div class="reveal">
+        <h3 class="subtitulo-tabla">Horario de clases</h3>
+        <figure class="foto foto-horario-clases" data-caption="Horario de clases dirigidas de Body-Fit Eurogym">
+          <img src="img/horarioClases.jpeg" alt="Horario de clases dirigidas de Body-Fit Eurogym" loading="lazy">
+          <figcaption>Horario de clases dirigidas</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <section id="contacto" class="alt">
+  <!-- SECCIÓN CONTACTO Y UBICACIÓN -->
+  <section id="contacto">
     <div class="wrap dos">
       <div class="reveal">
         <h2>Ven a vernos</h2>
@@ -318,10 +256,18 @@
           <a class="btn" href="https://maps.google.com/?q=Calle+de+Jos%C3%A9+Manuel+Pedregal+16,+33401+Avil%C3%A9s" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
       </div>
-      <figure class="foto mapa reveal" data-caption="Entrada principal en C/ José Manuel Pedregal 16">
-        <img src="fotoEntrada2V.jpeg" alt="Entrada y recepción de Body-Fit Eurogym en Avilés" loading="lazy">
-        <figcaption>Entrada · C/ José Manuel Pedregal 16</figcaption>
-      </figure>
+
+      <!-- Pareja de fotos exteriores: fachada general + puerta de acceso -->
+      <div class="contacto-fotos reveal">
+        <figure class="foto mapa" data-caption="Fachada exterior en C/ José Manuel Pedregal 16">
+          <img src="img/fuera.jpeg" alt="Fachada exterior de Body-Fit Eurogym en Avilés" loading="lazy">
+          <figcaption>Fachada · C/ José Manuel Pedregal 16</figcaption>
+        </figure>
+        <figure class="foto mapa-sub" data-caption="Puerta principal de acceso">
+          <img src="img/fueraPuerta.jpeg" alt="Puerta de entrada a Body-Fit Eurogym" loading="lazy">
+          <figcaption>Acceso principal</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 </main>
@@ -335,13 +281,13 @@
 
 <!-- VISOR LIGHTBOX PARA AMPLIAR FOTOS -->
 <dialog id="lightbox" class="lightbox" aria-label="Visor de imágenes">
-  <button class="lb-close" type="button" aria-label="Cerrar visor">&times;</button>
-  <button class="lb-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+  <button class="lb-close" type="button" aria-label="Cerrar visor">×</button>
+  <button class="lb-prev" type="button" aria-label="Foto anterior">‹</button>
   <div class="lb-body">
     <img id="lb-img" src="" alt="">
     <p id="lb-caption"></p>
   </div>
-  <button class="lb-next" type="button" aria-label="Foto siguiente">&#8250;</button>
+  <button class="lb-next" type="button" aria-label="Foto siguiente">›</button>
 </dialog>
 
 <script>
@@ -359,58 +305,94 @@
     localStorage.setItem('eurogym-theme', next);
   });
 
-  // 2. Filtro de categorías en La Sala
-  const filtros = document.querySelectorAll('.filtro');
-  const itemsMosaico = document.querySelectorAll('#galeria-mosaico .foto');
+  // 2. Menú hamburguesa en móvil y tablet
+  const menuBtn = document.getElementById('menu-toggle');
+  const navPrincipal = document.getElementById('nav-principal');
 
-  filtros.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filtros.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const cat = btn.dataset.filter;
+  function closeMenu() {
+    navPrincipal.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
 
-      itemsMosaico.forEach(item => {
-        if (cat === 'all' || item.dataset.cat === cat) {
-          item.classList.remove('dimmed');
-        } else {
-          item.classList.add('dimmed');
-        }
-      });
-    });
+  menuBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = navPrincipal.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(isOpen));
   });
 
-  // 3. Lightbox interactivo para todas las fotos
+  navPrincipal.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!navPrincipal.contains(e.target) && !menuBtn.contains(e.target)) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) closeMenu();
+  });
+
+  // 3. Lightbox interactivo y zoom al hacer clic en todas las fotos
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lb-img');
   const lbCaption = document.getElementById('lb-caption');
   const allFotos = Array.from(document.querySelectorAll('.foto img'));
   let currentIndex = 0;
+  let isZoomed = false;
+
+  function resetZoom() {
+    isZoomed = false;
+    lbImg.classList.remove('zoomed');
+    lbImg.style.transformOrigin = 'center center';
+  }
 
   function openLightbox(index) {
     currentIndex = (index + allFotos.length) % allFotos.length;
     const img = allFotos[currentIndex];
     const figure = img.closest('.foto');
+    resetZoom();
     lbImg.src = img.src;
     lbImg.alt = img.alt;
     lbCaption.textContent = figure?.dataset.caption || img.alt;
     if (!lightbox.open) lightbox.showModal();
   }
 
+  lbImg.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const rect = lbImg.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 100;
+    const y = ((e.clientY - rect.top) / rect.height) * 100;
+    isZoomed = !isZoomed;
+    lbImg.style.transformOrigin = `${x}% ${y}%`;
+    lbImg.classList.toggle('zoomed', isZoomed);
+  });
+
   allFotos.forEach((img, idx) => {
     img.closest('.foto').addEventListener('click', () => openLightbox(idx));
   });
 
-  document.querySelector('.lb-close').addEventListener('click', () => lightbox.close());
+  document.querySelector('.lb-close').addEventListener('click', () => {
+    resetZoom();
+    lightbox.close();
+  });
   document.querySelector('.lb-prev').addEventListener('click', () => openLightbox(currentIndex - 1));
   document.querySelector('.lb-next').addEventListener('click', () => openLightbox(currentIndex + 1));
 
   lightbox.addEventListener('click', (e) => {
-    if (e.target === lightbox) lightbox.close();
+    if (e.target === lightbox) {
+      resetZoom();
+      lightbox.close();
+    }
   });
 
   document.addEventListener('keydown', (e) => {
     if (!lightbox.open) return;
-    if (e.key === 'Escape') lightbox.close();
+    if (e.key === 'Escape') {
+      resetZoom();
+      lightbox.close();
+    }
     if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
     if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
   });
@@ -430,4 +412,3 @@
 
 </body>
 </html>
->>>>>>> 76a19478cce2bfb9f96a2c252de40c50661055da
