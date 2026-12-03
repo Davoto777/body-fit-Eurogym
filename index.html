@@ -106,23 +106,23 @@
 
       <!-- Mosaico principal -->
       <div class="mosaico" id="galeria-mosaico">
-        <figure class="foto m1 reveal" data-cat="musculacion" data-caption="Vista general de la sala de musculación">
+        <figure class="foto m1 reveal" data-cat="musculacion">
           <img src="img/generalAbajo2.jpg" alt="Vista general de la sala de musculación de Body-Fit Eurogym" loading="eager">
         </figure>
 
-        <figure class="foto m2 reveal" data-cat="musculacion" data-caption="Musculación y peso libre">
+        <figure class="foto m2 reveal" data-cat="musculacion">
           <img src="img/mancuernasBancos.jpeg" alt="Zona de mancuernas y bancos de entrenamiento" loading="lazy">
         </figure>
 
-        <figure class="foto m3 reveal" data-cat="cardio" data-caption="Cardio y funcional">
+        <figure class="foto m3 reveal" data-cat="cardio">
           <img src="img/fotoEntradaCintas.jpeg" alt="Pasillo y zona de cintas de correr" loading="lazy">
         </figure>
 
-        <figure class="foto m4 reveal" data-cat="cardio" data-caption="Sala de clases dirigidas">
+        <figure class="foto m4 reveal" data-cat="cardio">
           <img src="img/sala1Lado.jpeg" alt="Sala diáfana para clases dirigidas y estiramientos" loading="lazy">
         </figure>
 
-        <figure class="foto m5 reveal" data-cat="musculacion" data-caption="Máquinas guiadas y poleas">
+        <figure class="foto m5 reveal" data-cat="musculacion">
           <img src="img/maquinas.jpg" alt="Máquinas de musculación guiadas" loading="lazy">
         </figure>
       </div>
@@ -131,28 +131,28 @@
       <details class="mas-fotos">
         <summary class="btn">Ver más zonas y equipamiento (+8 fotos)</summary>
         <div class="grid-extra">
-          <figure class="foto" data-cat="musculacion" data-caption="Zona de press y multipower">
+          <figure class="foto" data-cat="musculacion">
             <img src="img/press.jpeg" alt="Multipower y bancos de press" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="musculacion" data-caption="Cruce de poleas y pecho">
+          <figure class="foto" data-cat="musculacion">
             <img src="img/pechoAperturas.jpeg" alt="Máquina de aperturas y poleas" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="cardio" data-caption="Planta superior · Zona de pierna y bici">
+          <figure class="foto" data-cat="cardio">
             <img src="img/arribaPierna.jpg" alt="Bicicletas estáticas y zona de pierna en planta superior" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="cardio" data-caption="Planta superior · Zona de abdominales y core">
+          <figure class="foto" data-cat="cardio">
             <img src="img/arribaAbs.jpeg" alt="Zona de abdominales y trabajo de core en planta superior" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="cardio" data-caption="Material funcional, saco y kettlebells">
+          <figure class="foto" data-cat="cardio">
             <img src="img/cosasSala.jpeg" alt="Saco de boxeo, kettlebells y material funcional" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="musculacion" data-caption="Agarres y accesorios de polea">
+          <figure class="foto" data-cat="musculacion">
             <img src="img/agarres.jpeg" alt="Panel organizado de agarres para poleas" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="musculacion" data-caption="Discos olímpicos y carga">
+          <figure class="foto" data-cat="musculacion">
             <img src="img/discos.jpg" alt="Soporte con discos de peso" loading="lazy">
           </figure>
-          <figure class="foto" data-cat="all" data-caption="Acceso y recepción interior">
+          <figure class="foto" data-cat="all">
             <img src="img/fotoEntrada2V.jpeg" alt="Pasillo de entrada y recepción de Body-Fit Eurogym" loading="lazy">
           </figure>
         </div>
@@ -205,7 +205,7 @@
 
       <div class="reveal">
         <h3 class="subtitulo-tabla">Horario de clases</h3>
-        <figure class="foto foto-horario-clases" data-caption="Horario de clases dirigidas de Body-Fit Eurogym">
+        <figure class="foto foto-horario-clases">
           <img src="img/horarioClases.jpeg" alt="Horario de clases dirigidas de Body-Fit Eurogym" loading="lazy">
           <figcaption>Horario de clases dirigidas</figcaption>
         </figure>
@@ -245,11 +245,11 @@
 
       <!-- Pareja de fotos exteriores: fachada general + puerta de acceso -->
       <div class="contacto-fotos reveal">
-        <figure class="foto mapa" data-caption="Fachada exterior en C/ José Manuel Pedregal 16">
+        <figure class="foto mapa">
           <img src="img/fuera.jpeg" alt="Fachada exterior de Body-Fit Eurogym en Avilés" loading="lazy">
           <figcaption>Fachada · C/ José Manuel Pedregal 16</figcaption>
         </figure>
-        <figure class="foto mapa-sub" data-caption="Puerta principal de acceso">
+        <figure class="foto mapa-sub">
           <img src="img/fueraPuerta.jpeg" alt="Puerta de entrada a Body-Fit Eurogym" loading="lazy">
           <figcaption>Acceso principal</figcaption>
         </figure>
@@ -271,7 +271,6 @@
   <button class="lb-prev" type="button" aria-label="Foto anterior">‹</button>
   <div class="lb-body">
     <img id="lb-img" src="" alt="">
-    <p id="lb-caption"></p>
   </div>
   <button class="lb-next" type="button" aria-label="Foto siguiente">›</button>
 </dialog>
@@ -323,7 +322,6 @@
   // 3. Lightbox interactivo y zoom al hacer clic en todas las fotos
   const lightbox = document.getElementById('lightbox');
   const lbImg = document.getElementById('lb-img');
-  const lbCaption = document.getElementById('lb-caption');
   const allFotos = Array.from(document.querySelectorAll('.foto img'));
   let currentIndex = 0;
   let isZoomed = false;
@@ -337,11 +335,9 @@
   function openLightbox(index) {
     currentIndex = (index + allFotos.length) % allFotos.length;
     const img = allFotos[currentIndex];
-    const figure = img.closest('.foto');
     resetZoom();
     lbImg.src = img.src;
     lbImg.alt = img.alt;
-    lbCaption.textContent = figure?.dataset.caption || img.alt;
     if (!lightbox.open) lightbox.showModal();
   }
 
