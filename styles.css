@@ -310,15 +310,27 @@ nav a:hover {
   border-color: #ffd166;
 }
 
-.btn-light {
-  border-color: #EEF0EC;
-  color: #EEF0EC;
+.btn-sm {
+  padding: 9px 15px;
+  font-size: 15px;
 }
 
-.btn-light:hover {
-  background: #EEF0EC;
-  color: #10161D;
-  border-color: #EEF0EC;
+/* REDES SOCIALES EN CONTACTO */
+.redes-sociales {
+  margin-top: 6px;
+}
+
+.redes-titulo {
+  display: block;
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.redes-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 /* BANDA DESTACADA */
