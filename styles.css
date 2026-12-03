@@ -345,6 +345,7 @@ nav a:hover {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 10px 32px;
   font: 600 22px/1.2 'Barlow Condensed', sans-serif;
   text-transform: uppercase;
@@ -507,6 +508,21 @@ h2 {
   margin: 0 0 18px;
   color: var(--muted);
   max-width: 54ch;
+}
+
+.texto-bloque:last-child {
+  margin-bottom: 0;
+}
+
+.enlace-app {
+  color: var(--steel);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.enlace-app:hover {
+  color: var(--ink);
 }
 
 .destacado-kick {
@@ -829,6 +845,17 @@ footer .wrap {
     font-size: 15px;
   }
 
+  .band {
+    padding: 14px 0;
+  }
+
+  .band .wrap {
+    justify-content: flex-start;
+    gap: 8px 18px;
+    font-size: 17px;
+    line-height: 1.25;
+  }
+
   section {
     padding: 60px 0;
   }
@@ -865,6 +892,11 @@ footer .wrap {
 
 /* MEDIA QUERIES: MÓVIL PEQUEÑO (<= 520px) */
 @media (max-width: 520px) {
+  .band .wrap {
+    gap: 6px 14px;
+    font-size: 15px;
+  }
+
   .contacto-fotos {
     grid-template-columns: 1fr;
   }
