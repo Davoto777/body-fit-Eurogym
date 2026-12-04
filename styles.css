@@ -419,8 +419,24 @@ h2 {
 }
 
 .foto-horario-clases {
-  min-height: 360px;
+  min-height: auto;
   width: 100%;
+  background: var(--bg);
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.foto-horario-clases img {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+}
+
+.foto-horario-clases:hover img {
+  transform: none;
 }
 
 /* MOSAICO */
@@ -801,10 +817,6 @@ footer .wrap {
   .valor-card h3 {
     flex: 0 0 36%;
   }
-
-  .foto-horario-clases {
-    min-height: 280px;
-  }
 }
 
 /* MEDIA QUERIES: MÓVIL (<= 700px) */
@@ -896,10 +908,6 @@ footer .wrap {
   .mapa,
   .mapa-sub {
     min-height: 240px;
-  }
-
-  .foto-horario-clases {
-    min-height: 230px;
   }
 }
 
